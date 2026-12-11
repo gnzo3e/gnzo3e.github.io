@@ -7,10 +7,10 @@ Widgets for the Corsair Xeneon Edge, made for iCUE's iFrame widget. Paste the UR
 
 ### Football
 
-Live scores, standings and your team's form for **Serie A**, **Premier League**, **LaLiga** and **Saudi Pro League**.
+Live scores, standings and your team's form for **Saudi Pro League**, **Serie A**, **Premier League** and **LaLiga**.
 
 ```
-<iframe src="https://gnzo3e.github.io/xeneon-edge/serie-a/?team=inter"></iframe>
+<iframe src="https://gnzo3e.github.io/xeneon-edge/football/?league=spl"></iframe>
 ```
 
 #### Features
@@ -45,7 +45,7 @@ Add these to the end of the URL, e.g. `?league=premier-league&team=ARS`.
 
 | Option | Example | What it does |
 |---|---|---|
-| `league` | `serie-a`, `premier-league`, `laliga`, `saudi-pro-league` | The league to start with. Default is `serie-a`. |
-| `team` | `JUV`, `INT`, `ARS`, `RMA` | The team to start with: its 3-letter code or name. |
+| `league` | `spl`, `serie-a`, `premier-league`, `laliga` | The league to start with. Default is `spl` (Saudi Pro League). |
+| `team` | `HIL`, `NAS`, `JUV`, `ARS` | The team to start with: its 3-letter code or name. |
 | `panels` | `matchday,table` | Show only these panels, in this order: `matchday`, `table`, `team`, `race`. |
 | `rotate` | `20` | Move every panel to its next view every 20 seconds. |
