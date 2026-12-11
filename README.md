@@ -10,7 +10,7 @@ Widgets for the Corsair Xeneon Edge, made for iCUE's iFrame widget. Paste the UR
 Live scores, standings and your team's form for **Saudi Pro League**, **Serie A**, **Premier League** and **LaLiga**.
 
 ```
-<iframe src="https://gnzo3e.github.io/xeneon-edge/football/?league=spl"></iframe>
+<iframe src="https://gnzo3e.github.io/xeneon-edge/football/?league=premier-league"></iframe>
 ```
 
 #### Features
